@@ -8,14 +8,17 @@ int UnorderedMap::baseHash(int key, int i) {
 int UnorderedMap::hash(int key, int i) {
     int index = baseHash(key, i);
     if(!keys[index] || keys[index] == key) return index;
-    return getInsertIndex(key, i + 1);
+    return hash(key, i + 1);
 }
 
 void UnorderedMap::insert(int key, int value) {
     int index = hash(key);
-
     keys[index] = key;
     data[index] = value;
+}
+
+void UnorderedMap::set(int key, int value) {
+    insert(key, value);
 }
 
 void UnorderedMap::log(){
@@ -24,7 +27,7 @@ void UnorderedMap::log(){
     }
 }
 
-int UnorderedMap::operator[](int key) {
+int& UnorderedMap::operator[](int key) {
     int index = hash(key);
     return data[index];
 }

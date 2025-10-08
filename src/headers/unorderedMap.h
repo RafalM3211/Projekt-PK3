@@ -12,7 +12,8 @@ class UnorderedMap {
 
     public:
     void insert(int key, int value);
+    void set(int key, int value);
     void log();
 
-    int operator[](int key);
+    int& operator[](int key);
 };
