@@ -7,13 +7,15 @@ class UnorderedMap {
     int size = INITIAL_SIZE;
     int keys[INITIAL_SIZE] { 0 };
     int data[INITIAL_SIZE] { 0 };
+    bool used[INITIAL_SIZE] { false };
     int baseHash(int key, int i = 0);
     int hash(int key, int i = 0);
+    void increaseSize();
 
     public:
     void insert(int key, int value);
     void set(int key, int value);
     void log();
 
-    int& operator[](int key);
+    int operator[](int key);
 };
