@@ -9,7 +9,14 @@ int main() {
   map.insert(2, 7);
   map.insert(12, 4);
   map.insert(0, 1);
+  map.insert(1, 1);
+  map.insert(3, 31);
+  map.insert(31, 32);
+  map.insert(32, 33);
+  map.insert(7, 7);
+  map.insert(7, 7);
+  map.insert(10, 10);
   map.log();
-  std::cout << map[0] << std::endl;
+
   return 0;
 }
