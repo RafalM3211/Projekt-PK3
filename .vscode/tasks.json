@@ -8,7 +8,6 @@
                 "-fdiagnostics-color=always",
                 "-g",
                 "main.cpp",
-                "unorderedMap.cpp",
                 "-o",
                 "${fileDirname}\\..\\build\\${fileBasenameNoExtension}.exe",
                 "-std=c++20"
@@ -33,7 +32,6 @@
                 "-fdiagnostics-color=always",
                 "-g",
                 "main.cpp",
-                "undorderedMap.cpp",
                 "-o",
                 "${fileDirname}\\..\\build\\${fileBasenameNoExtension}.exe",
                 "-std=c++20"
